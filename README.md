@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="screenshot" src="https://github.com/user-attachments/assets/855ee239-cac9-4e8a-9a8a-1581c190e58e" />
 # TextBloc Studio
 
 Générateur d’images texte en **4K** directement dans le navigateur, conçu pour créer rapidement des visuels à blocs colorés pour les réseaux sociaux (Instagram, Facebook, TikTok, Shorts).
