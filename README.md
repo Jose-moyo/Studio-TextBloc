@@ -4,7 +4,10 @@ Générateur d’images texte en **4K** directement dans le navigateur, conçu p
 
 Aperçu de TextBloc Studio
 
-<img width="1920" height="1080" alt="Aperçu de TextBloc Studio" src="https://github.com/user-attachments/assets/855ee239-cac9-4e8a-9a8a-1581c190e58e" />
+<img width="1920" height="1020" alt="Capture d&#39;écran 2026-12-03 073217" src="https://github.com/user-attachments/assets/61666196-08ad-45d4-adf2-e40e6a9044d0" />
+
+Aperçu de TextBloc Studio 2
+<img width="1920" height="1020" alt="Capture d&#39;écran 2026-12-03 073257" src="https://github.com/user-attachments/assets/1f6bdf4d-c634-4376-8292-03f762574925" />
 
 ## Fonctionnalités
 
