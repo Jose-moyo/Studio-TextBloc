@@ -1,13 +1,13 @@
-# TextBloc Studio
+# Studio-TextBloc
 
 Générateur d’images texte en **4K** directement dans le navigateur, conçu pour créer rapidement des visuels à blocs colorés pour les réseaux sociaux (Instagram, Facebook, TikTok, Shorts).
 
-## Aperçu de TextBloc Studio
+## Aperçu de Studio-TextBloc
 
 <img width="1920" height="1020" alt="Capture d&#39;écran 2026-12-03 073217" src="https://github.com/user-attachments/assets/61666196-08ad-45d4-adf2-e40e6a9044d0" />
 
+## Aperçu de Studio-TextBloc 2
 
-## Aperçu de TextBloc Studio 2
 <img width="1920" height="1020" alt="Capture d&#39;écran 2026-12-03 073257" src="https://github.com/user-attachments/assets/1f6bdf4d-c634-4376-8292-03f762574925" />
 
 ## Fonctionnalités
@@ -31,6 +31,7 @@ Générateur d’images texte en **4K** directement dans le navigateur, conçu p
   - Interface tout-en-un sans défilement sur ordinateur et réactive sur mobile.
 
 ## Utilisation
-Ouvrir [TextBloc Studio](https://studiotextbloc.vercel.app/) directement dans un navigateur moderne (Chrome, Edge, Firefox, Safari).
 
-> Aucune installation
+Ouvrir [Studio-TextBloc](https://studiotextbloc.vercel.app/) directement dans un navigateur moderne (Chrome, Edge, Firefox, Safari).
+
+> Aucune installation nécessaire : tout fonctionne directement dans le navigateur.
