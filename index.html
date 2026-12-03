@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>TextBloc Studio</title>
+<title>Studio-TextBloc</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzBlMGUxMyIvPjxyZWN0IHg9IjgiIHk9IjEwIiB3aWR0aD0iNDgiIGhlaWdodD0iMTUiIHJ4PSI0IiBmaWxsPSIjYjllM2ZmIi8+PHJlY3QgeD0iMjQiIHk9IjI3IiB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHJ4PSI0IiBmaWxsPSIjYjllM2ZmIi8+PHJlY3QgeD0iMTYiIHk9IjQ1IiB3aWR0aD0iMzIiIGhlaWdodD0iMTAiIHJ4PSI0IiBmaWxsPSIjZmZkMWRjIi8+PC9zdmc+Cg==">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@600;800&family=Oswald:wght@700&display=swap">
 <style>
 :root{
@@ -64,13 +66,7 @@ main{max-width:620px;margin:0 auto;padding:10px 12px 24px}
   box-shadow:0 2px 10px rgba(0,0,0,.04);
 }
 .brand{display:flex;align-items:center;gap:9px;min-width:0}
-.brand-mark{
-  width:28px;height:28px;border-radius:8px;
-  background:linear-gradient(135deg,var(--acc),var(--acc-hover));
-  color:var(--acc-fg);
-  display:grid;place-items:center;font-weight:800;font-size:12px;flex:none;
-  box-shadow:0 4px 12px var(--acc-soft);
-}
+.brand-mark{width:28px;height:28px;flex:none;display:block}
 .brand h1{font-size:15px;font-weight:800;letter-spacing:-.02em;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .top-actions{display:flex;align-items:center;gap:6px;flex:none}
 .icon-btn{
@@ -178,6 +174,8 @@ textarea{height:64px;min-height:54px;resize:none;line-height:1.38}
   display:none;
 }
 .clr-btn.vis{display:block}
+#tag{padding-right:62px}
+#clrTag{top:50%;margin-top:2px;transform:translateY(-50%)}
 .clr-btn:hover{background:rgba(239,68,68,.12);border-color:var(--danger)}
 input[type=range]{width:100%;margin-top:4px;accent-color:var(--acc);height:16px;cursor:pointer}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
@@ -220,7 +218,8 @@ input[type=range]{width:100%;margin-top:4px;accent-color:var(--acc);height:16px;
 }
 .dropzone:hover,.dropzone.over{background:var(--acc);color:var(--acc-fg)}
 .dropzone input[type=file]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
-#lprompt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+#lgc,.dropzone{min-width:0}
+#lprompt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;max-width:100%}
 #lbox{display:none;margin-top:7px}
 .chip-row{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:7px}
 .chip{
@@ -340,7 +339,7 @@ input[type=range]{width:100%;margin-top:4px;accent-color:var(--acc);height:16px;
   canvas#cv{width:auto;height:auto;max-width:100%;max-height:100%}
   #ct{
     margin:0;height:100%;min-height:0;overflow-y:auto;
-    display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr auto;gap:8px;
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:8px;
     align-content:stretch;
   }
   #txc,#clc{grid-column:1/3}
@@ -356,8 +355,8 @@ input[type=range]{width:100%;margin-top:4px;accent-color:var(--acc);height:16px;
 <main>
   <header class="topbar">
     <div class="brand">
-      <div class="brand-mark" aria-hidden="true">Tb</div>
-      <h1>TextBloc Studio</h1>
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0e0e13"/><rect x="8" y="10" width="48" height="15" rx="4" fill="#b9e3ff"/><rect x="24" y="27" width="16" height="16" rx="4" fill="#b9e3ff"/><rect x="16" y="45" width="32" height="10" rx="4" fill="#ffd1dc"/></svg>
+      <h1>Studio-TextBloc</h1>
     </div>
     <div class="top-actions">
       <button type="button" class="icon-btn" id="themeBtn" aria-label="Changer de thème">Thème : Auto</button>
@@ -388,9 +387,12 @@ input[type=range]{width:100%;margin-top:4px;accent-color:var(--acc);height:16px;
         <button type="button" class="clr-btn" id="clrTxt" aria-label="Vider le texte">Effacer</button>
       </div>
       <div class="g2" style="margin-top:8px">
-        <label class="fld" style="margin:0">Tag
-          <input type="text" id="tag" placeholder="Ton tag">
-        </label>
+        <div class="fld" style="margin:0"><label for="tag">Tag</label>
+          <div class="txt-wrap">
+            <input type="text" id="tag" placeholder="Ton tag">
+            <button type="button" class="clr-btn" id="clrTag" aria-label="Vider le tag">Effacer</button>
+          </div>
+        </div>
         <div class="fld" style="margin:0">Position du tag
           <div class="seg" id="tposSeg" role="group" aria-label="Position du tag">
             <button type="button" data-val="bottom" aria-pressed="true">En bas</button>
@@ -516,6 +518,7 @@ input[type=range]{width:100%;margin-top:4px;accent-color:var(--acc);height:16px;
 const $=id=>document.getElementById(id);
 const STORAGE_KEY='textbloc_studio_v3';
 const EXPORT_RES=3840;
+const SAMPLE_TAG='Ton tag';
 const SAMPLE_TXT='Écris ou colle ton texte\npour créer tes blocs';
 const F={
   Montserrat:{w:800,fb:'"Arial Black",Arial,sans-serif'},
@@ -532,7 +535,7 @@ const UI_ACCENTS=[
 ];
 const DEFAULTS={
   txt:'',
-  tag:'Ton tag',
+  tag:'',
   tpos:'bottom',
   fmt:'1080x1920',
   fnt:'Montserrat',
@@ -722,7 +725,8 @@ function render(c,k,isPreview=false){
 
   const rawTxt=$('txt').value;
   const sourceTxt=(rawTxt.trim()===''&&isPreview)?SAMPLE_TXT:rawTxt;
-  const tag=$('tag').value.trim();
+  const rawTag=$('tag').value.trim();
+  const tag=(!rawTag&&rawTxt.trim()===''&&isPreview)?SAMPLE_TAG:rawTag;
   const showTag=Boolean(tag&&state.tpos==='bottom');
   const layout=computeLayout(g,W,H,name,requestedSize,sourceTxt,tag,showTag,$('tagFnt').checked);
   const {size,items,bh,gap,blankH,ts,th,tagGap,total,marginX,maxBoxW,adjusted}=layout;
@@ -796,6 +800,7 @@ function updateUIReadouts(){
   $('dimBadge').textContent=`${W} × ${H} · ${FMT_LABELS[state.fmt]}`;
   $('safeBtn').style.display=state.fmt==='1080x1920'?'none':'';
   $('clrTxt').classList.toggle('vis',$('txt').value.length>0);
+  $('clrTag').classList.toggle('vis',$('tag').value.length>0);
 }
 
 function drawNow(){
@@ -847,7 +852,7 @@ function applyTheme(t){
 
 function applyData(d){
   $('txt').value=d.txt??DEFAULTS.txt;
-  $('tag').value=d.tag??DEFAULTS.tag;
+  $('tag').value=d.tag===SAMPLE_TAG?'':(d.tag??DEFAULTS.tag);
   state.tpos=(d.tpos==='none'||d.tpos==='bottom')?d.tpos:DEFAULTS.tpos;
   state.fmt=FMT_LABELS[d.fmt]?d.fmt:DEFAULTS.fmt;
   $('fnt').value=F[d.fnt]?d.fnt:DEFAULTS.fnt;
@@ -911,6 +916,11 @@ bindSeg('alnSeg','aln');
 $('clrTxt').addEventListener('click',()=>{
   $('txt').value='';
   $('txt').focus();
+  drawNow();
+});
+$('clrTag').addEventListener('click',()=>{
+  $('tag').value='';
+  $('tag').focus();
   drawNow();
 });
 $('themeBtn').addEventListener('click',()=>{
@@ -984,6 +994,7 @@ function loadLogoFile(f){
     $('lbox').style.display='block';
     $('lrm').style.display='block';
     $('lprompt').textContent=f.name||'Logo importé';
+    $('lf').title=f.name||'';
     $('note').textContent='';
     updateLogoTouchMode();
     drawNow();
@@ -999,6 +1010,7 @@ function removeLogo(){
   if(logoUrl){URL.revokeObjectURL(logoUrl);logoUrl=null}
   logo=null;logoLocked=false;draggingLogo=false;
   $('lf').value='';
+  $('lf').title='';
   $('lprompt').textContent='Importer un logo PNG';
   $('lbox').style.display='none';
   $('lrm').style.display='none';
