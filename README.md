@@ -30,8 +30,6 @@ Aperçu de TextBloc Studio 2
   - Interface tout-en-un sans défilement sur ordinateur et réactive sur mobile.
 
 ## Utilisation
-
-1. Cloner ou télécharger le dépôt.
-2. Ouvrir [index.html](index.html) directement dans un navigateur moderne (Chrome, Edge, Firefox, Safari).
+Ouvrir [TextBloc Studio](https://studiotextbloc.vercel.app/) directement dans un navigateur moderne (Chrome, Edge, Firefox, Safari).
 
 > Aucune installation, aucun build et aucun backend ne sont nécessaires : tout fonctionne localement dans un seul fichier HTML.
