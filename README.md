@@ -32,4 +32,4 @@ Aperçu de TextBloc Studio 2
 ## Utilisation
 Ouvrir [TextBloc Studio](https://studiotextbloc.vercel.app/) directement dans un navigateur moderne (Chrome, Edge, Firefox, Safari).
 
-> Aucune installation, aucun build et aucun backend ne sont nécessaires : tout fonctionne localement dans un seul fichier HTML.
+> Aucune installation
